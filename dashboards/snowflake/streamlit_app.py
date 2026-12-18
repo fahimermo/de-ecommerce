@@ -448,6 +448,6 @@ st.caption(
     "Data source: Snowflake | "
     "DBT_PIPELINE_MARTS | "
     "Orchestrated with Apache Airflow | "
-    "Author: Abass KABORE | " 
-    "Repository: https://github.com/absonkab/data-engineering-ecommerce | " 
+    "Author: fahimermo | " 
+    "Repository: https://github.com/fahimermo/de-ecommerce | " 
 )

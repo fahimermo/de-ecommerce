@@ -1002,15 +1002,6 @@ Potential extensions include:
 - Implement CI/CD automation for code quality and pipeline validation.
 - Explore cloud deployment and additional data warehouse integrations.
 
-## Author
-
-**Yacouba Abass KABORE**
-
-Data Engineer focused on data pipelines, streaming architectures, analytics and observability.
-
-GitHub: 
-* [@absonkab](https://github.com/absonkab) `https://github.com/absonkab`
-
 ---
 
 This project is built for learning and portfolio purposes. 

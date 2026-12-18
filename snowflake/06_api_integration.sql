@@ -5,7 +5,7 @@ USE ROLE ACCOUNTADMIN;
 CREATE OR REPLACE API INTEGRATION ECOMMERCE_GITHUB_INTEGRATION
     API_PROVIDER = GIT_HTTPS_API
     API_ALLOWED_PREFIXES = (
-        'https://github.com/absonkab'
+        'https://github.com/fahimermo'
     )
     ENABLED = TRUE;
 
